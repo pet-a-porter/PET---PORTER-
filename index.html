@@ -1,11 +1,9 @@
- <!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="ru">
 
 <head>
-
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <meta name="description" content="PET-À-PORTER — дизайнерская одежда для маленьких собак.">
@@ -15,35 +13,69 @@
   <link rel="stylesheet" href="style.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <style>
+    /* NEW COLLECTION */
+
+    .collection-title {
+      text-align: center;
+      padding: 65px 20px 45px;
+    }
+
+    .collection-title span {
+      font-size: 10px;
+      letter-spacing: 4px;
+      color: #b69a91;
+    }
+
+    .collection-title h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(30px, 5vw, 48px);
+      font-weight: 400;
+      letter-spacing: 3px;
+      margin: 18px 0;
+      color: #493c38;
+    }
+
+    .collection-title p {
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: #a78680;
+    }
+
+    /* FLOATING PRODUCT PHOTOS */
 
     .product-photo {
-
-      padding: 0;
-
-      overflow: hidden;
-
+      padding: 0 !important;
+      overflow: visible !important;
       position: relative;
-
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
     }
 
     .product-photo img {
-
       width: 100%;
-
       height: 100%;
-
-      object-fit: cover;
-
+      object-fit: contain !important;
       display: block;
-
+      filter: drop-shadow(0 15px 18px rgba(80, 55, 45, 0.13));
+      transition: transform 0.5s ease, filter 0.5s ease;
     }
 
+    .product:hover .product-photo img {
+      transform: translateY(-9px) scale(1.025);
+      filter: drop-shadow(0 22px 22px rgba(80, 55, 45, 0.17));
+    }
+
+    .product {
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+    }
   </style>
 
 </head>
@@ -53,303 +85,295 @@
 <header class="header">
 
   <a href="#" class="logo">
-
     PET-À-PORTER
-
     <span>little fashion house</span>
-
   </a>
 
   <nav>
-
     <a href="#collection">Коллекция</a>
-
     <a href="#about">О бренде</a>
-
     <a href="#contacts">Контакты</a>
-
   </nav>
+
+</header>
 
 <main>
 
+  <!-- HERO BANNER -->
 
-<section class="hero">
+  <section class="hero">
 
-  <img
-    class="hero-image"
-    src="images/IMG_5853.jpeg"
-    alt="PET-À-PORTER"
-  >
+    <img
+      class="hero-image"
+      src="images/IMG_5853.jpeg"
+      alt="PET-À-PORTER"
+    >
 
-  <div class="hero-shade"></div>
+    <div class="hero-shade"></div>
 
-  <div class="hero-content">
-    <p class="eyebrow">PET FASHION · LITTLE LUXURY</p>
+    <div class="hero-content">
 
-    <h1>Маленькие лапки.<br><i>Большой стиль.</i></h1>
+      <p class="eyebrow">PET FASHION · LITTLE LUXURY</p>
 
-    <a href="#collection" class="pink-button">
-      Открыть коллекцию
-    </a>
+      <h1>Маленькие лапки.<br><i>Большой стиль.</i></h1>
 
-    <span class="hero-note">
-      Made with love for little companions
-    </span>
-  </div>
+      <a href="#collection" class="pink-button">
+        Открыть коллекцию
+      </a>
 
-</section>
-
-
-<section class="intro">
-
-  <div class="products">
-
-    <!-- CHAMPAGNE -->
-
-    <article class="product">
-
-      <div class="product-photo champagne">
-
-        <img src="images/0F271BC1-2FB6-48F1-83B9-92EBA3ECEC2F.jpeg" alt="Champagne — одежда для собак">
-
-      </div>
-
-      <h3>Champagne</h3>
-
-      <div class="product-bottom">
-
-        <strong>4 990 ₽</strong>
-
-        <button onclick="orderProduct('Champagne',4990)">Заказать +</button>
-
-      </div>
-
-    </article>
-
-    <!-- NAVY DREAM -->
-
-    <article class="product">
-
-      <div class="product-photo navy">
-
-        <img src="images/IMG_5785.jpeg" alt="Navy Dream — синяя одежда для собак">
-
-      </div>
-
-      <h3>Navy Dream</h3>
-
-      <div class="product-bottom">
-
-        <strong>3 990 ₽</strong>
-
-        <button onclick="orderProduct('Navy Dream',3990)">Заказать +</button>
-
-      </div>
-
-    </article>
-
-    <!-- PINKY BLOSSOM -->
-
-    <article class="product">
-
-      <div class="product-photo pink">
-
-        <img src="images/IMG_5796.jpeg" alt="Pinky Blossom — розовая одежда для собак">
-
-      </div>
-
-      <h3>Pinky Blossom</h3>
-
-      <div class="product-bottom">
-
-        <strong>3 990 ₽</strong>
-
-        <button onclick="orderProduct('Pinky Blossom',3990)">Заказать +</button>
-
-      </div>
-
-    </article>
-
-    <!-- BUTTERCREAM -->
-
-    <article class="product">
-
-      <div class="product-photo buttercream">
-
-        <img src="images/IMG_5797.jpeg" alt="Buttercream — светлая одежда для собак">
-
-      </div>
-
-      <h3>Buttercream</h3>
-
-      <div class="product-bottom">
-
-        <strong>3 990 ₽</strong>
-
-        <button onclick="orderProduct('Buttercream',3990)">Заказать +</button>
-
-      </div>
-
-    </article>
-
-    <!-- SUNDAY BABY -->
-
-    <article class="product">
-
-      <div class="product-photo grey">
-
-        <img src="images/IMG_5846.jpeg" alt="Sunday Baby — серое худи с розовой клетчатой подкладкой">
-
-      </div>
-
-      <h3>Sunday Baby</h3>
-
-      <div class="product-bottom">
-
-        <strong>3 990 ₽</strong>
-
-        <button onclick="orderProduct('Sunday Baby',3990)">Заказать +</button>
-
-      </div>
-
-    </article>
-
-  </div>
-
-</section>
-
-<section class="size-section" id="sizes">
-
-  <h2>Идеальная посадка </h2>
-
-  <p>Для правильного выбора размера понадобятся три замера вашей собачки:</p>
-
-  <div class="measurements">
-
-    <div>
-
-      <b>01</b>
-
-      <h3>Обхват шеи</h3>
-
-      <span>Измерьте основание шеи.</span>
+      <span class="hero-note">
+        Made with love for little companions
+      </span>
 
     </div>
 
-    <div>
+  </section>
 
-      <b>02</b>
+  <!-- COLLECTION -->
 
-      <h3>Обхват груди</h3>
+  <section class="intro" id="collection">
 
-      <span>Измерьте самую широкую часть груди.</span>
+    <div class="collection-title">
 
-    </div>
+      <span>THE NEW SEASON</span>
 
-    <div>
+      <h2>NEW COLLECTION</h2>
 
-      <b>03</b>
-
-      <h3>Длина спины</h3>
-
-      <span>От основания шеи до основания хвоста.</span>
+      <p>Little outfits. Big personality.</p>
 
     </div>
 
-  </div>
+    <div class="products">
 
-  <p class="size-note">Размеры и наличие уточняются при оформлении заявки.</p>
+      <!-- CHAMPAGNE -->
 
-</section>
+      <article class="product">
 
-<section class="about" id="about">
+        <div class="product-photo champagne">
 
-  <h2>Больше, чем просто<br><i>одежда для собак.</i></h2>
+          <img src="images/0F271BC1-2FB6-48F1-83B9-92EBA3ECEC2F.jpeg" alt="Champagne — одежда для собак">
 
-  <p>
+        </div>
 
-    PET-À-PORTER — маленький мир большой любви
+        <h3>Champagne</h3>
 
-    к деталям, эстетике и нашим четвероногим друзьям.
+        <div class="product-bottom">
 
-  </p>
+          <strong>4 990 ₽</strong>
 
-  <p>Мы верим, что стиль не зависит от размера.</p>
+          <button onclick="orderProduct('Champagne',4990)">Заказать +</button>
 
-</section>
+        </div>
 
-<section class="order-section" id="order">
+      </article>
 
-  <h2>Ваша маленькая история<br>начинается здесь </h2>
+      <!-- NAVY DREAM -->
 
-  <p>Выберите любимую модель и оставьте заявку. Мы свяжемся с вами для уточнения деталей.</p>
+      <article class="product">
 
-  <form id="orderForm">
+        <div class="product-photo navy">
 
-    <input type="hidden" id="selectedProduct" name="product">
+          <img src="images/IMG_5785.jpeg" alt="Navy Dream — синяя одежда для собак">
 
-    <input type="hidden" id="selectedPrice" name="price">
+        </div>
 
-    <label for="fullName">Ваше ФИО</label>
+        <h3>Navy Dream</h3>
 
-    <input id="fullName" name="fullName" placeholder="Имя и фамилия" required>
+        <div class="product-bottom">
 
-    <label for="phone">Номер телефона</label>
+          <strong>3 990 ₽</strong>
 
-    <input id="phone" name="phone" type="tel" placeholder="+7..." required>
+          <button onclick="orderProduct('Navy Dream',3990)">Заказать +</button>
 
-    <label for="telegram">Ваш Telegram</label>
+        </div>
 
-    <input id="telegram" name="telegram" placeholder="@username" required>
+      </article>
 
-    <label for="size">Желаемый размер</label>
+      <!-- PINKY BLOSSOM -->
 
-    <select id="size" name="size" required>
+      <article class="product">
 
-      <option value="">Выберите размер</option>
+        <div class="product-photo pink">
 
-      <option>XS</option>
+          <img src="images/IMG_5796.jpeg" alt="Pinky Blossom — розовая одежда для собак">
 
-      <option>S</option>
+        </div>
 
-      <option>M</option>
+        <h3>Pinky Blossom</h3>
 
-      <option>L</option>
+        <div class="product-bottom">
 
-      <option>Не знаю, нужна консультация</option>
+          <strong>3 990 ₽</strong>
 
-    </select>
+          <button onclick="orderProduct('Pinky Blossom',3990)">Заказать +</button>
 
-    <label for="dogInfo">Порода и замеры собачки</label>
+        </div>
 
-    <textarea id="dogInfo" name="dogInfo" placeholder="Например: мальтипу, обхват груди..." rows="3"></textarea>
+      </article>
 
-    <label class="consent">
+      <!-- BUTTERCREAM -->
 
-      <input type="checkbox" required>
+      <article class="product">
 
-      Я согласен(на) на обработку персональных данных согласно политике конфиденциальности.
+        <div class="product-photo buttercream">
 
-    </label>
+          <img src="images/IMG_5797.jpeg" alt="Buttercream — светлая одежда для собак">
 
-    <button type="submit" class="pink-button">Отправить заявку ♡</button>
+        </div>
 
-    <p id="formMessage"></p>
+        <h3>Buttercream</h3>
 
-  </form>
+        <div class="product-bottom">
 
-</section>
+          <strong>3 990 ₽</strong>
+
+          <button onclick="orderProduct('Buttercream',3990)">Заказать +</button>
+
+        </div>
+
+      </article>
+
+      <!-- SUNDAY BABY -->
+
+      <article class="product">
+
+        <div class="product-photo grey">
+
+          <img src="images/IMG_5846.jpeg" alt="Sunday Baby — серое худи с розовой клетчатой подкладкой">
+
+        </div>
+
+        <h3>Sunday Baby</h3>
+
+        <div class="product-bottom">
+
+          <strong>3 990 ₽</strong>
+
+          <button onclick="orderProduct('Sunday Baby',3990)">Заказать +</button>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- SIZE GUIDE -->
+
+  <section class="size-section" id="sizes">
+
+    <h2>Идеальная посадка</h2>
+
+    <p>Для правильного выбора размера понадобятся три замера вашей собачки:</p>
+
+    <div class="measurements">
+
+      <div>
+        <b>01</b>
+        <h3>Обхват шеи</h3>
+        <span>Измерьте основание шеи.</span>
+      </div>
+
+      <div>
+        <b>02</b>
+        <h3>Обхват груди</h3>
+        <span>Измерьте самую широкую часть груди.</span>
+      </div>
+
+      <div>
+        <b>03</b>
+        <h3>Длина спины</h3>
+        <span>От основания шеи до основания хвоста.</span>
+      </div>
+
+    </div>
+
+    <p class="size-note">Размеры и наличие уточняются при оформлении заявки.</p>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="about" id="about">
+
+    <h2>Больше, чем просто<br><i>одежда для собак.</i></h2>
+
+    <p>
+      PET-À-PORTER — маленький мир большой любви
+      к деталям, эстетике и нашим четвероногим друзьям.
+    </p>
+
+    <p>Мы верим, что стиль не зависит от размера.</p>
+
+  </section>
+
+  <!-- ORDER FORM -->
+
+  <section class="order-section" id="order">
+
+    <h2>Ваша маленькая история<br>начинается здесь</h2>
+
+    <p>Выберите любимую модель и оставьте заявку. Мы свяжемся с вами для уточнения деталей.</p>
+
+    <form id="orderForm">
+
+      <input type="hidden" id="selectedProduct" name="product">
+
+      <input type="hidden" id="selectedPrice" name="price">
+
+      <label for="fullName">Ваше ФИО</label>
+
+      <input id="fullName" name="fullName" placeholder="Имя и фамилия" required>
+
+      <label for="phone">Номер телефона</label>
+
+      <input id="phone" name="phone" type="tel" placeholder="+7..." required>
+
+      <label for="telegram">Ваш Telegram</label>
+
+      <input id="telegram" name="telegram" placeholder="@username" required>
+
+      <label for="size">Желаемый размер</label>
+
+      <select id="size" name="size" required>
+        <option value="">Выберите размер</option>
+        <option>XS</option>
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+        <option>Не знаю, нужна консультация</option>
+      </select>
+
+      <label for="dogInfo">Порода и замеры собачки</label>
+
+      <textarea id="dogInfo" name="dogInfo" placeholder="Например: мальтипу, обхват груди..." rows="3"></textarea>
+
+      <label class="consent">
+
+        <input type="checkbox" required>
+
+        Я согласен(на) на обработку персональных данных согласно политике конфиденциальности.
+
+      </label>
+
+      <button type="submit" class="pink-button">Отправить заявку ♡</button>
+
+      <p id="formMessage"></p>
+
+    </form>
+
+  </section>
 
 </main>
+
+<!-- FOOTER -->
 
 <footer id="contacts">
 
   <a href="#" class="logo">
-
     PET-À-PORTER
-
     <span>little fashion house</span>
-
   </a>
 
   <p>Маленькая мода. Большая любовь.</p>
@@ -363,5 +387,4 @@
 <script src="script.js"></script>
 
 </body>
-
 </html>
