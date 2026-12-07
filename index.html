@@ -18,6 +18,32 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <style>
+    /* HEADER LOGO */
+
+    .header .logo span,
+    footer .logo span {
+      display: none !important;
+    }
+
+    /* HERO BANNER */
+
+    .hero {
+      position: relative;
+    }
+
+    .hero-content,
+    .hero-shade {
+      display: none !important;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
     /* NEW COLLECTION */
 
     .collection-title {
@@ -26,9 +52,7 @@
     }
 
     .collection-title span {
-      font-size: 10px;
-      letter-spacing: 4px;
-      color: #b69a91;
+      display: none;
     }
 
     .collection-title h2 {
@@ -41,9 +65,7 @@
     }
 
     .collection-title p {
-      font-size: 11px;
-      letter-spacing: 2px;
-      color: #a78680;
+      display: none;
     }
 
     /* FLOATING PRODUCT PHOTOS */
@@ -62,6 +84,7 @@
       height: 100%;
       object-fit: contain !important;
       display: block;
+      background: transparent !important;
       filter: drop-shadow(0 15px 18px rgba(80, 55, 45, 0.13));
       transition: transform 0.5s ease, filter 0.5s ease;
     }
@@ -135,11 +158,7 @@
 
     <div class="collection-title">
 
-      <span>THE NEW SEASON</span>
-
       <h2>NEW COLLECTION</h2>
-
-      <p>Little outfits. Big personality.</p>
 
     </div>
 
@@ -151,7 +170,7 @@
 
         <div class="product-photo champagne">
 
-          <img src="images/0F271BC1-2FB6-48F1-83B9-92EBA3ECEC2F.jpeg" alt="Champagne — одежда для собак">
+          <img src="images/IMG_5857.png" alt="Champagne — одежда для собак">
 
         </div>
 
@@ -173,7 +192,7 @@
 
         <div class="product-photo navy">
 
-          <img src="images/IMG_5785.jpeg" alt="Navy Dream — синяя одежда для собак">
+          <img src="images/IMG_5859.png" alt="Navy Dream — синяя одежда для собак">
 
         </div>
 
@@ -195,7 +214,7 @@
 
         <div class="product-photo pink">
 
-          <img src="images/IMG_5796.jpeg" alt="Pinky Blossom — розовая одежда для собак">
+          <img src="images/IMG_5855.png" alt="Pinky Blossom — розовая одежда для собак">
 
         </div>
 
@@ -217,7 +236,7 @@
 
         <div class="product-photo buttercream">
 
-          <img src="images/IMG_5797.jpeg" alt="Buttercream — светлая одежда для собак">
+          <img src="images/IMG_5856.png" alt="Buttercream — светлая одежда для собак">
 
         </div>
 
@@ -239,7 +258,7 @@
 
         <div class="product-photo grey">
 
-          <img src="images/IMG_5846.jpeg" alt="Sunday Baby — серое худи с розовой клетчатой подкладкой">
+          <img src="images/IMG_5858.png" alt="Sunday Baby — серое худи с розовой клетчатой подкладкой">
 
         </div>
 
